@@ -1,0 +1,58 @@
+.success-page {
+  min-height: 100vh;
+  background: #eafaf1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.success-card {
+  background: white;
+  width: 360px;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.checkmark {
+  width: 70px;
+  height: 70px;
+  background: #27ae60;
+  color: white;
+  font-size: 40px;
+  border-radius: 50%;
+  margin: 0 auto 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.success-text {
+  margin: 10px 0 20px;
+  color: #555;
+}
+
+.order-details {
+  background: #f4f4f4;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.success-card button {
+  width: 100%;
+  padding: 12px;
+  background: #2c3e50;
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.success-empty {
+  padding: 40px;
+  text-align: center;
+}

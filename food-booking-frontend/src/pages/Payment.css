@@ -1,0 +1,60 @@
+.payment-page {
+  min-height: 100vh;
+  background: #fff6db;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.payment-card {
+  background: white;
+  padding: 30px;
+  width: 360px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.payment-card h2 {
+  margin-bottom: 10px;
+}
+
+.payment-amount {
+  margin: 10px 0 20px;
+  font-size: 16px;
+}
+
+.qr-box {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+}
+
+.qr-box img {
+  width: 200px;
+  height: 200px;
+}
+
+.pay-btn {
+  width: 100%;
+  padding: 12px;
+  background: #27ae60;
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.note {
+  margin-top: 10px;
+  font-size: 12px;
+  color: gray;
+}
+
+.payment-empty {
+  padding: 40px;
+  text-align: center;
+}
